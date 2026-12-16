@@ -1,5 +1,6 @@
 # 💫 About Me:
 Hi, I'm Nasrullah! 👋<br><br>CSE student passionate about  Backend, **AI, Computer Vision, Robotics, and Autonomous Systems**. I enjoy building intelligent solutions, exploring emerging technologies, and solving real-world engineering problems.<br><br>🚀 Building today, shaping intelligent systems for tomorrow.<br>
+
 🌐 **Portfolio:** [Explore My Portfolio](https://nas-portfolio-tau.vercel.app/)
 
 📧 **Email:** [nasrullah4222@gmail.com](mailto:nasrullah4222@gmail.com)
